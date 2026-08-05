@@ -1,0 +1,6 @@
+lm_head.weight = 383385600 bytes/call (Q8G group 128)
+ceiling @6thr DDR5-6000 = 74.6-78.9 GB/s (use 78.9 as the best observed)
+
+  rep: lm_head 0.33s over 50 steps = 6.600 ms/call -> 58.1 GB/s  (73.6% of ceiling)  [share 7.3%]
+  rep: lm_head 0.33s over 50 steps = 6.600 ms/call -> 58.1 GB/s  (73.6% of ceiling)  [share 7.3%]
+  rep: lm_head 0.33s over 50 steps = 6.600 ms/call -> 58.1 GB/s  (73.6% of ceiling)  [share 7.4%]

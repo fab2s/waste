@@ -1,0 +1,9 @@
+# DIMM_MTS=6000  governor=performance  (fresh boot, thread list matched to dimm4800 pass)
+threads  1  array 192 MB  COPY   44.7  TRIAD   45.7  READ   22.2  GB/s
+threads  2  array 192 MB  COPY   69.4  TRIAD   51.6  READ   42.5  GB/s
+threads  4  array 192 MB  COPY   69.0  TRIAD   51.4  READ   69.9  GB/s
+threads  6  array 192 MB  COPY   68.0  TRIAD   50.7  READ   69.9  GB/s
+threads  8  array 192 MB  COPY   47.3  TRIAD   49.0  READ   61.0  GB/s
+threads 12  array 192 MB  COPY   48.2  TRIAD   49.1  READ   58.6  GB/s
+threads 16  array 192 MB  COPY   47.6  TRIAD   48.4  READ   56.7  GB/s
+threads 24  array 192 MB  COPY   46.3  TRIAD   47.7  READ   58.1  GB/s

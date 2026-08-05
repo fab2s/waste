@@ -1,0 +1,52 @@
+# xpar_placement  2026-08-04T19:21:32+02:00
+# WASTE 0.6.3 (container v0, backend AVX-512, crc32 slice8, x86_64)
+# threads=6 n=512 budget=22G reps=3 cooldown=15s
+# governor powersave, max 5662000 kHz
+# WASTE_XPAR: 0 = one task per row range (default), 1 = one task per routed expert
+
+--- warm-up round (discarded) ---
+1 CCD, 6 cpus          XPAR=0  cpus 0-5       :  15.5701 tok/s  bytes_read 15244357632  WARMUP
+1 CCD, 6 cpus          XPAR=1  cpus 0-5       :  15.5403 tok/s  bytes_read 15244357632  WARMUP
+SPLIT 3+3 x2 CCDs      XPAR=0  cpus 0-2,6-8   :  12.1142 tok/s  bytes_read 15244357632  WARMUP
+SPLIT 3+3 x2 CCDs      XPAR=1  cpus 0-2,6-8   :  11.9908 tok/s  bytes_read 15244357632  WARMUP
+all 24 cpus            XPAR=0  cpus 0-23      :  14.5859 tok/s  bytes_read 15244357632  WARMUP
+all 24 cpus            XPAR=1  cpus 0-23      :  14.5914 tok/s  bytes_read 15244357632  WARMUP
+--- round 1 ---
+1 CCD, 6 cpus          XPAR=0  cpus 0-5       :  15.3169 tok/s  bytes_read 15244357632
+1 CCD, 6 cpus          XPAR=1  cpus 0-5       :  16.1059 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=0  cpus 0-2,6-8   :  12.1007 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=1  cpus 0-2,6-8   :  12.1298 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=0  cpus 0-23      :  14.6186 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=1  cpus 0-23      :  14.6928 tok/s  bytes_read 15244357632
+--- round 2 ---
+1 CCD, 6 cpus          XPAR=0  cpus 0-5       :  16.1249 tok/s  bytes_read 15244357632
+1 CCD, 6 cpus          XPAR=1  cpus 0-5       :  16.1205 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=0  cpus 0-2,6-8   :  12.1277 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=1  cpus 0-2,6-8   :  12.0757 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=0  cpus 0-23      :  14.5185 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=1  cpus 0-23      :  14.7098 tok/s  bytes_read 15244357632
+--- round 3 ---
+1 CCD, 6 cpus          XPAR=0  cpus 0-5       :  16.1432 tok/s  bytes_read 15244357632
+1 CCD, 6 cpus          XPAR=1  cpus 0-5       :  16.1357 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=0  cpus 0-2,6-8   :  12.1059 tok/s  bytes_read 15244357632
+SPLIT 3+3 x2 CCDs      XPAR=1  cpus 0-2,6-8   :  12.0932 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=0  cpus 0-23      :  14.4761 tok/s  bytes_read 15244357632
+all 24 cpus            XPAR=1  cpus 0-23      :  14.0349 tok/s  bytes_read 15244357632
+
+=== medians (warm-up excluded) ===
+config                       XPAR=0       XPAR=1  XPAR gain
+------                       ------       ------  ---------
+1 CCD, 6 cpus               16.1249      16.1205      -0.0%
+SPLIT 3+3 x2 CCDs           12.1059      12.0932      -0.1%
+all 24 cpus                 14.5185      14.6928       1.2%
+
+=== cross-CCD penalty, computed within each XPAR setting ===
+XPAR=0: split 3+3 -24.9%   all-24 -10.0%   (vs one CCD)
+XPAR=1: split 3+3 -25.0%   all-24 -8.9%   (vs one CCD)
+
+A penalty that shrinks toward 0% under XPAR=1 would mean it is a property of
+row-range parallelism, not of the hardware. One that survives is a property of
+the placement.
+
+bytes_read: 15244357632
+Raw log: results/xpar_placement_20260804_192132.log

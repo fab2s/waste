@@ -1,0 +1,4 @@
+modinfo nvidia_fs: modinfo: ERROR: Module nvidia_fs not found.
+driver: nvidia-driver-595-open 595.71.05-0ubuntu0.26.04.1
+loaded: /lib/modules/7.0.0-28-generic/kernel/nvidia-595-open/nvidia.ko
+cmdline: BOOT_IMAGE=/boot/vmlinuz-7.0.0-28-generic root=UUID=3432b962-2d1b-4341-be39-1728ac7dbb50 ro quiet splash amd_iommu=on iommu=pt crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M

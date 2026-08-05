@@ -1,0 +1,35 @@
+device: NVIDIA GeForce RTX 5060 Ti  sm_120  15.5 GB VRAM  36 SMs
+theoretical VRAM bandwidth: 448.0 GB/s (128-bit @ 14001 MHz)
+
+=== dispatch calibration (empty kernel) ===
+  launch + synchronize      4.39 us   <- floor for one dependent dispatch
+  launch only, amortised    1.30 us   <- floor when nothing waits
+  verdict: single-digit-to-low-double-digit us => dispatch path is clean (container adds nothing measurable)
+
+=== lm_head  [163840 x 2304] int8 + fp16 group-128 scales = 383385600 bytes ===
+  correctness vs CPU reference: rel L2 1.021e-07, max|err|/max|ref| 1.248e-07  OK
+  1. kernel only          0.9940 ms     385.7 GB/s of VRAM
+  2. round trip           1.0561 ms   (+0.0621 ms over kernel = transfer + launch + sync)
+  3. dependent chain      1.0011 ms/dispatch  (sync between each)
+  4. queued chain         0.9962 ms/dispatch  (one sync at the end)
+     dependency cost      0.0049 ms/dispatch  (3 minus 4)
+  --
+  CPU (AVX-512, 6 threads, measured): 6.6000 ms  ->  GPU round trip is 6.25x FASTER
+
+=== expert matrix  [1024 x 2304] int8 + fp16 group-128 scales = 2396160 bytes ===
+  correctness vs CPU reference: rel L2 1.017e-07, max|err|/max|ref| 9.405e-08  OK
+  1. kernel only          0.0059 ms     405.3 GB/s of VRAM
+  2. round trip           0.0194 ms   (+0.0135 ms over kernel = transfer + launch + sync)
+  3. dependent chain      0.0114 ms/dispatch  (sync between each)
+  4. queued chain         0.0059 ms/dispatch  (one sync at the end)
+     dependency cost      0.0055 ms/dispatch  (3 minus 4)
+  --
+  at ~624 dispatches/token: 7.13 ms/token of dependent-dispatch cost alone
+
+=== expert stream to VRAM (the hop an on-device engine still pays) ===
+  one token's routed experts: 544 MB
+  H2D pinned      19.807 ms     28.8 GB/s   => 31.7% of a 62.5 ms CPU token
+  H2D pageable    20.812 ms     27.4 GB/s   => 33.3% of a 62.5 ms CPU token
+  --
+  expert set 16.5 GB vs 15.5 GB usable VRAM: does NOT fit — the hop is paid every token
+

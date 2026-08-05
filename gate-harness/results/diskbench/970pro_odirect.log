@@ -1,0 +1,22 @@
+# tools/diskbench.c WITH the O_DIRECT fix, 2026-08-04T12:01:41+02:00
+# 970 PRO (Gen3 x4, link ceiling 3.94 GB/s), 62% full, record 3 MB
+--- threads 1 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   2.13 GB/s
+seq read    :   3.15 GB/s  (cache bypassed)
+rand  1 thr :   2.85 GB/s  -> 0.23 tok/s at 12.5 GB/token cold
+--- threads 6 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   1.96 GB/s
+seq read    :   3.13 GB/s  (cache bypassed)
+rand  1 thr :   2.84 GB/s  -> 0.23 tok/s at 12.5 GB/token cold
+rand  2 thr :   3.32 GB/s  -> 0.27 tok/s at 12.5 GB/token cold
+rand  4 thr :   3.33 GB/s  -> 0.27 tok/s at 12.5 GB/token cold
+--- threads 12 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   2.12 GB/s
+seq read    :   3.15 GB/s  (cache bypassed)
+rand  1 thr :   2.91 GB/s  -> 0.23 tok/s at 12.5 GB/token cold
+rand  2 thr :   3.32 GB/s  -> 0.27 tok/s at 12.5 GB/token cold
+rand  4 thr :   3.33 GB/s  -> 0.27 tok/s at 12.5 GB/token cold
+rand  8 thr :   3.33 GB/s  -> 0.27 tok/s at 12.5 GB/token cold

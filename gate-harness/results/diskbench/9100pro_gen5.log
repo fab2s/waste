@@ -1,0 +1,28 @@
+# tools/diskbench.c WITH the O_DIRECT fix (fd5db8c), 2026-08-04T22:18:45+02:00
+# 9100 PRO 2TB (Gen5 x4, link ceiling 15.75 GB/s), 1% full, record 3 MB
+# NOTE: fresh empty drive with a working heatsink. The 970 PRO 'before' pair was
+#       taken at 62% full and — discovered later — with the thermal-pad film still
+#       on, i.e. effectively no heatsink contact. Fill level and thermals both differ;
+#       this is a different-drive comparison, not a controlled one.
+--- threads 1 ---
+file 16.0 GB, record 3.0 MB, path /data/hermes/.diskbench
+seq write   :  10.80 GB/s
+seq read    :  10.53 GB/s  (cache bypassed)
+rand  1 thr :   8.95 GB/s  -> 0.72 tok/s at 12.5 GB/token cold
+--- threads 6 ---
+file 16.0 GB, record 3.0 MB, path /data/hermes/.diskbench
+seq write   :  10.79 GB/s
+seq read    :  10.55 GB/s  (cache bypassed)
+rand  1 thr :   9.22 GB/s  -> 0.74 tok/s at 12.5 GB/token cold
+rand  2 thr :  13.22 GB/s  -> 1.06 tok/s at 12.5 GB/token cold
+rand  4 thr :  13.55 GB/s  -> 1.08 tok/s at 12.5 GB/token cold
+--- threads 12 ---
+file 16.0 GB, record 3.0 MB, path /data/hermes/.diskbench
+seq write   :  10.78 GB/s
+seq read    :  10.56 GB/s  (cache bypassed)
+rand  1 thr :   9.31 GB/s  -> 0.74 tok/s at 12.5 GB/token cold
+rand  2 thr :  13.26 GB/s  -> 1.06 tok/s at 12.5 GB/token cold
+rand  4 thr :  13.61 GB/s  -> 1.09 tok/s at 12.5 GB/token cold
+rand  8 thr :  13.64 GB/s  -> 1.09 tok/s at 12.5 GB/token cold
+--- drive temp after the run ---
+  47 C

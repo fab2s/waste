@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6a7242c9-98c7-486e-a614-130a069e3162" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/gate-harness/MANIFEST.md" beforeDir="false" afterPath="$PROJECT_DIR$/gate-harness/MANIFEST.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/bw_stream_4800.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/bw_stream_6000.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/REPORT.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/bw_stream.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/cache_hit_vs_length.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/dram_lever.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/lm_head_profile.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/placement_matrix.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/clean_20260804_110412/run.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/dimm4800_20260804_132202/bw_stream_short.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/env_post_expo.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/env_pre_expo.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/gate2_pcie.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/lever_dram_6000_expo.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/bench_kimi-linear-48b-vq2r-scaled.jsonl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/bench_kimi-linear-48b-vq2r.jsonl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/bench_kimi-linear-48b.jsonl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/forward_kimi-linear-48b-vq2r.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/forward_kimi-linear-48b.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/plan_kimi-linear-48b-vq2r.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/plan_kimi-linear-48b.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/profile_kimi-linear-48b-vq2r.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gate-harness/results/quant_20260804_142155/profile_kimi-linear-48b.log" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <execution>
+        <execution />
+      </execution>
+    </execution>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000053" />
+      <entry key="MS500" value="1.0021516091019003" />
+      <entry key="S2" value="2.224107827617773" />
+      <entry key="S5" value="6.989452733609588" />
+      <entry key="S10" value="12.392397338995334" />
+      <entry key="S30" value="20.739683768026097" />
+      <entry key="S60" value="24.643644102876685" />
+      <entry key="M2" value="28.437038250835986" />
+      <entry key="M5" value="38.004913382371136" />
+      <entry key="M10" value="47.30887268879111" />
+      <entry key="M15" value="53.64233028999759" />
+      <entry key="M30" value="69.11372534017605" />
+      <entry key="H1" value="89.06142839347844" />
+      <entry key="H2" value="112.0921471861443" />
+      <entry key="H4" value="137.08331474646158" />
+      <entry key="D1" value="177.87640171831058" />
+      <entry key="W1" value="188.159119573025" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.460498753974054E-42" />
+      <entry key="MS500" value="5.103025510778894E-9" />
+      <entry key="S2" value="0.008451950304940828" />
+      <entry key="S5" value="0.14817767424768197" />
+      <entry key="S10" value="0.3849385330772721" />
+      <entry key="S30" value="0.7274399177770313" />
+      <entry key="S60" value="0.8529008839115079" />
+      <entry key="M2" value="0.9235263309813321" />
+      <entry key="M5" value="0.9687991453376812" />
+      <entry key="M10" value="0.9997389115901092" />
+      <entry key="M15" value="1.0678526290239567" />
+      <entry key="M30" value="1.3909840649842924" />
+      <entry key="H1" value="1.9042805720336116" />
+      <entry key="H2" value="2.4631875573030704" />
+      <entry key="H4" value="2.993920164444145" />
+      <entry key="D1" value="3.777402177278473" />
+      <entry key="W1" value="3.966407640830713" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9794202975869288" />
+      <entry key="MS500" value="0.9977204365260851" />
+      <entry key="S2" value="2.2144273891888298" />
+      <entry key="S5" value="7.100976641142719" />
+      <entry key="S10" value="12.73961457755517" />
+      <entry key="S30" value="21.445679261968486" />
+      <entry key="S60" value="25.484187510954015" />
+      <entry key="M2" value="29.353737684106854" />
+      <entry key="M5" value="38.97044416351411" />
+      <entry key="M10" value="48.30670712895854" />
+      <entry key="M15" value="54.70873106440491" />
+      <entry key="M30" value="70.50366478960211" />
+      <entry key="H1" value="90.9649553036128" />
+      <entry key="H2" value="114.55483991265906" />
+      <entry key="H4" value="140.07693520542682" />
+      <entry key="D1" value="181.65374175188992" />
+      <entry key="W1" value="192.12551792637677" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/bin/php" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HUJEhEXISva9EIHGx5uHV061S9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "gates",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PS-262.8665.325" />
+        <option value="bundled-php-predefined-a98d8de5180a-ff90ddd8021d-com.jetbrains.php.sharedIndexes-PS-262.8665.325" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6a7242c9-98c7-486e-a614-130a069e3162" name="Changes" comment="" />
+      <created>1785916603104</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785916603104</updated>
+      <workItem from="1785916604104" duration="11047000" />
+      <workItem from="1785962483678" duration="2278000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

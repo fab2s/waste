@@ -1,0 +1,30 @@
+# tools/diskbench.c on the drive holding the container, 2026-08-04T11:59:38+02:00
+# record size 2.54 MB = this model's expert record (K3's is ~11.8 MB)
+# device: /dev/nvme0n1p2  468G  273G  171G  62% /
+--- threads 1 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   1.87 GB/s
+seq read    :  42.83 GB/s  (cache bypassed)
+rand  1 thr :  34.45 GB/s  -> 2.76 tok/s at 12.5 GB/token cold
+--- threads 4 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   1.85 GB/s
+seq read    :  42.30 GB/s  (cache bypassed)
+rand  1 thr :  35.21 GB/s  -> 2.82 tok/s at 12.5 GB/token cold
+rand  2 thr :  56.58 GB/s  -> 4.53 tok/s at 12.5 GB/token cold
+rand  4 thr :  56.55 GB/s  -> 4.52 tok/s at 12.5 GB/token cold
+--- threads 6 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   1.81 GB/s
+seq read    :  42.36 GB/s  (cache bypassed)
+rand  1 thr :  34.38 GB/s  -> 2.75 tok/s at 12.5 GB/token cold
+rand  2 thr :  59.33 GB/s  -> 4.75 tok/s at 12.5 GB/token cold
+rand  4 thr :  58.24 GB/s  -> 4.66 tok/s at 12.5 GB/token cold
+--- threads 12 ---
+file 16.0 GB, record 3.0 MB, path /home/fab2s/ai/waste_containers/.diskbench
+seq write   :   2.10 GB/s
+seq read    :  44.67 GB/s  (cache bypassed)
+rand  1 thr :  36.75 GB/s  -> 2.94 tok/s at 12.5 GB/token cold
+rand  2 thr :  56.38 GB/s  -> 4.51 tok/s at 12.5 GB/token cold
+rand  4 thr :  64.26 GB/s  -> 5.14 tok/s at 12.5 GB/token cold
+rand  8 thr :  65.72 GB/s  -> 5.26 tok/s at 12.5 GB/token cold

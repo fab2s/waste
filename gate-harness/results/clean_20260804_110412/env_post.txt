@@ -1,0 +1,65 @@
+==============================================================
+env_snapshot  2026-08-04T11:40:52+02:00  host exa
+==============================================================
+
+--- kernel / distro ---
+Linux 7.0.0-28-generic x86_64 GNU/Linux
+Ubuntu 26.04 LTS
+
+--- CPU ---
+CPU(s):                                  24
+Model name:                              AMD Ryzen 9 9900X 12-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      12
+Socket(s):                               1
+CPU(s) scaling MHz:                      58%
+NUMA node(s):                            1
+L3 / CCD groups (cores sharing an L3 — placement matters, see README):
+  0-5,12-17
+  6-11,18-23
+SIMD: avx512_bf16 avx512_bitalg avx512bw avx512cd avx512dq avx512f avx512ifma avx512vbmi avx512_vbmi2 avx512vl avx512_vnni avx512_vp2intersect avx512_vpopcntdq 
+
+--- frequency policy (RESETS TO powersave ON EVERY REBOOT) ---
+governor : performance
+amd_pstate: active
+EPP      : performance
+clocks   : avg 3541 MHz, max 5473 MHz (idle-biased if sampled at rest)
+
+--- memory ---
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi       4.1Gi        19Gi        25Mi       6.7Gi        25Gi
+  (dmidecode needs sudo — run: sudo dmidecode -t 17 | grep -E 'Size|Speed|Part Number|Rank')
+  NOTE: 'Configured Memory Speed' below the kit's rating means EXPO/XMP is OFF.
+
+--- thermals ---
+  Tctl     66.8 C
+  Tccd1    48.5 C
+  Tccd2    43.1 C
+  (Tccd1 vs Tccd2 asymmetry indicates the scheduler is favouring one CCD)
+
+--- storage holding the container ---
+  /dev/nvme0n1p2  468G  273G  172G  62% /
+  nvme0    Samsung SSD 970 PRO 512GB  link 8.0 GT/s PCIe x4
+
+--- engine + container ---
+WASTE 0.6.3 (container v0, backend AVX-512, crc32 slice8, x86_64)
+  WASTE 0.6.3 (container v0, backend AVX-512, crc32 slice8, x86_64)
+  
+    arch          kimi-linear
+    layers        27
+    experts       256 (top-8)
+    hidden        2304
+    parameters    49.12 B total, 3.11 B active/token
+    quantization  experts VQ3R, trunk Q4G/Q8G/F32
+    expert cache  1.65 GB
+  plan --json:
+    {"ctx":4096,"trunk_bytes":1035872000,"state_bytes":110952448,"scratch_bytes":186965504,"min_expert_cache":42663936,"floor_bytes":1376453888,"recommended_bytes":3104343296,"physical_ram_bytes":32212865024,"usable_ram_bytes":32212865024}
+  git: 4d37298
+
+--- competing load (should be near-idle for a valid measurement) ---
+  %CPU COMMAND
+   4.9 claude
+   3.8 localsearch-ext
+   2.0 gnome-shell
+   1.7 ptyxis
+   0.6 mempalace-mcp

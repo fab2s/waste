@@ -1,0 +1,11 @@
+# READ repeatability at 6000, 5 reps each at the two candidate peak points
+rep 1  threads  4  array 192 MB  COPY   69.0  TRIAD   50.6  READ   70.0  GB/s
+rep 1  threads  6  array 192 MB  COPY   71.2  TRIAD   52.5  READ   79.4  GB/s
+rep 2  threads  4  array 192 MB  COPY   69.4  TRIAD   51.2  READ   70.7  GB/s
+rep 2  threads  6  array 192 MB  COPY   69.1  TRIAD   52.5  READ   79.1  GB/s
+rep 3  threads  4  array 192 MB  COPY   69.8  TRIAD   51.4  READ   70.6  GB/s
+rep 3  threads  6  array 192 MB  COPY   69.8  TRIAD   52.2  READ   78.9  GB/s
+rep 4  threads  4  array 192 MB  COPY   68.4  TRIAD   51.1  READ   69.9  GB/s
+rep 4  threads  6  array 192 MB  COPY   68.3  TRIAD   51.8  READ   76.6  GB/s
+rep 5  threads  4  array 192 MB  COPY   68.9  TRIAD   51.3  READ   70.5  GB/s
+rep 5  threads  6  array 192 MB  COPY   69.9  TRIAD   52.4  READ   79.8  GB/s

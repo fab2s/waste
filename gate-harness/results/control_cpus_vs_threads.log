@@ -1,0 +1,10 @@
+--- rep 1 ---
+6 compute thr, 6 cpus (CCD1)       cpus 0-5          thr  6 :   15.25 tok/s  bytes 15244357632
+6 compute thr, 12 cpus (CCD1+SMT)  cpus 0-5,12-17    thr  6 :   13.97 tok/s  bytes 15244357632
+6 compute thr, all 24 cpus         cpus 0-23         thr  6 :   14.20 tok/s  bytes 15244357632
+12 compute thr, 12 cpus CCD1+SMT   cpus 0-5,12-17    thr 12 :   14.92 tok/s  bytes 15244357632
+--- rep 2 ---
+6 compute thr, 6 cpus (CCD1)       cpus 0-5          thr  6 :   15.05 tok/s  bytes 15244357632
+6 compute thr, 12 cpus (CCD1+SMT)  cpus 0-5,12-17    thr  6 :   13.70 tok/s  bytes 15244357632
+6 compute thr, all 24 cpus         cpus 0-23         thr  6 :   13.57 tok/s  bytes 15244357632
+12 compute thr, 12 cpus CCD1+SMT   cpus 0-5,12-17    thr 12 :   14.91 tok/s  bytes 15244357632

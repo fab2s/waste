@@ -1,0 +1,51 @@
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+===== VQ3R (shipping) =====
+device: NVIDIA GeForce RTX 5060 Ti  sm_120  36 SMs  16.6 GB  448 GB/s theoretical
+format: stages=3 entries=256 vec_dim=8 index_block=64
+
+kind   shape        decode ms   build ms   apply ms   decode rel    lut rel
+----   -----        ---------   --------   --------   ----------    -------
+gate   1024x2304       0.0219     0.0063     0.0232     3.34e-07   3.37e-07
+up     1024x2304       0.0219     0.0064     0.0235     3.54e-07   3.31e-07
+down   2304x1024       0.0228     0.0034     0.0245     2.38e-07   2.33e-07
+
+per routed expert (gate+up+down): decode 0.0666 ms, apply 0.0712 ms, build 0.0161 ms
+projected per token — 26 layers x top-8, kernels only:
+  decode-matvec :    13.86 ms   (every expert reconstructs)
+  lut, engine amortization :    15.85 ms   (gate/up tables built once per layer)
+
+A projection, not a measurement: it assumes every routed expert costs the
+same as this one and ignores routing, the residual stream and lm_head. The
+engine has no CUDA backend, so no end-to-end tok/s is claimed.
+
+===== VQ2R =====
+device: NVIDIA GeForce RTX 5060 Ti  sm_120  36 SMs  16.6 GB  448 GB/s theoretical
+format: stages=2 entries=256 vec_dim=8 index_block=64
+
+kind   shape        decode ms   build ms   apply ms   decode rel    lut rel
+----   -----        ---------   --------   --------   ----------    -------
+gate   1024x2304       0.0217     0.0046     0.0136     3.42e-07   3.21e-07
+up     1024x2304       0.0218     0.0046     0.0142     3.44e-07   3.24e-07
+down   2304x1024       0.0165     0.0027     0.0150     2.38e-07   2.30e-07
+
+per routed expert (gate+up+down): decode 0.0600 ms, apply 0.0428 ms, build 0.0118 ms
+projected per token — 26 layers x top-8, kernels only:
+  decode-matvec :    12.48 ms   (every expert reconstructs)
+  lut, engine amortization :     9.70 ms   (gate/up tables built once per layer)
+
+A projection, not a measurement: it assumes every routed expert costs the
+same as this one and ignores routing, the residual stream and lm_head. The
+engine has no CUDA backend, so no end-to-end tok/s is claimed.

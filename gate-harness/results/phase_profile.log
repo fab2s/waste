@@ -1,0 +1,17 @@
+# WASTE_PROFILE=1 WASTE_LOOKAHEAD=0 WASTE_CACHE_MB=20000, taskset -c 0-5
+# ./test_forward <container> 1008,10484,318,15383,387 out.bin 5
+-- profile (s, 10 steps) --
+    LUT build       0.11    8.4%
+  kda               0.16   12.0%
+  mla               0.06    4.5%
+  moe(all)          1.07   78.6%
+    expert I/O      0.51   37.4%
+    expert mm       0.52   38.0%
+  lm_head           0.07    4.9%
+    LUT apply       0.40   29.3%
+  accounted         1.36
+cache: 971 hits / 1109 misses = 46.7% hit, 0 evictions, 2.75 GB read
+
+# lm_head.weight from manifest.json:
+#   fmt 2 (Q8G), group 128, shape [163840, 2304]
+#   bytes 383385600 = 377487360 quantised + 5898240 scales

@@ -1,0 +1,42 @@
+# cpus_vs_taskset  2026-08-05T22:46:49+02:00
+# WASTE 0.6.6 (container v0, backend AVX-512, crc32 slice8, x86_64)
+# threads=6 n=512 budget=22G reps=3 cooldown=15s
+# WASTE_IO_THREADS=<default>
+# governor powersave, max 5662016 kHz
+# mem: 29 GiB total, 22 GiB available
+
+--- warm-up round (discarded) ---
+taskset 1 CCD      taskset  0-5       :  14.8228 tok/s  bytes_read 15244357632  WARMUP
+--cpus 1 CCD       cpus     0-5       :  15.1691 tok/s  bytes_read 15244357632  WARMUP
+taskset SPLIT 3+3  taskset  0-2,6-8   :  11.7368 tok/s  bytes_read 15244357632  WARMUP
+--cpus SPLIT 3+3   cpus     0-2,6-8   :  11.8003 tok/s  bytes_read 15244357632  WARMUP
+--- round 1 ---
+taskset 1 CCD      taskset  0-5       :  15.4846 tok/s  bytes_read 15244357632
+--cpus 1 CCD       cpus     0-5       :  15.1961 tok/s  bytes_read 15244357632
+taskset SPLIT 3+3  taskset  0-2,6-8   :  11.9989 tok/s  bytes_read 15244357632
+--cpus SPLIT 3+3   cpus     0-2,6-8   :  12.0600 tok/s  bytes_read 15244357632
+--- round 2 ---
+taskset 1 CCD      taskset  0-5       :  15.5443 tok/s  bytes_read 15244357632
+--cpus 1 CCD       cpus     0-5       :  15.2762 tok/s  bytes_read 15244357632
+taskset SPLIT 3+3  taskset  0-2,6-8   :  11.9776 tok/s  bytes_read 15244357632
+--cpus SPLIT 3+3   cpus     0-2,6-8   :  12.1337 tok/s  bytes_read 15244357632
+--- round 3 ---
+taskset 1 CCD      taskset  0-5       :  15.3554 tok/s  bytes_read 15244357632
+--cpus 1 CCD       cpus     0-5       :  15.4324 tok/s  bytes_read 15244357632
+taskset SPLIT 3+3  taskset  0-2,6-8   :  12.2342 tok/s  bytes_read 15244357632
+--cpus SPLIT 3+3   cpus     0-2,6-8   :  11.9354 tok/s  bytes_read 15244357632
+
+=== medians (warm-up excluded) ===
+  taskset 1 CCD      15.4846 tok/s
+grep: unrecognized option '--cpus 1 CCD'
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+  --cpus 1 CCD       n/a tok/s
+  taskset SPLIT 3+3  11.9989 tok/s
+grep: unrecognized option '--cpus SPLIT 3+3'
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+  --cpus SPLIT 3+3   n/a tok/s
+
+=== cross-CCD penalty, computed within each METHOD ===
+./cpus_vs_taskset.sh: line 104: M[--cpus  1 CCD]: unbound variable

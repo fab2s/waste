@@ -1,0 +1,28 @@
+# gate1_levers bandwidth  2026-08-04T13:43:07+02:00
+# WASTE 0.6.3 (container v0, backend AVX-512, crc32 slice8, x86_64)
+# pinned cpus=0-5 threads=6 n=512 reps=5
+# DIMM configured speed: 6000 MT/s
+
+== BANDWIDTH LEVER (bandwidth varies, compute fixed) ==
+This side runs at the CURRENT DIMM speed: 6000 MT/s
+  dimm=6000MT/s                       15.6869 tok/s  bytes_read 15244357632  (warm-up, discarded)
+  dimm=6000MT/s                       15.6288 tok/s  bytes_read 15244357632
+  dimm=6000MT/s                       15.6137 tok/s  bytes_read 15244357632
+  dimm=6000MT/s                       15.6083 tok/s  bytes_read 15244357632
+  dimm=6000MT/s                       15.6411 tok/s  bytes_read 15244357632
+  dimm=6000MT/s                       15.6620 tok/s  bytes_read 15244357632
+  -> dimm=6000MT/s MEDIAN: 15.6288 tok/s
+
+NEXT: change ONLY the DIMM speed and re-run this exact command.
+  - reboot into BIOS, toggle EXPO/XMP (or set the speed manually)
+  - verify with: sudo dmidecode -t 17 | grep "Configured Memory Speed"
+  - confirm FCLK ended up sensible (~2000-2100 MHz for DDR5-6000, 1:1 UCLK)
+  - re-set the governor: sudo cpupower frequency-set -g performance
+  - re-run: ./gate1_levers.sh bandwidth
+  - also re-run ./bw_stream to get the new ceiling
+
+Do NOT change anything else between the two sides — not the drive holding the
+container, not the thread pinning, not -n. One variable at a time.
+
+READ: if tok/s tracks the bandwidth change, bandwidth-bound. If it does not
+      move on EITHER lever, the limiter is dependency latency.

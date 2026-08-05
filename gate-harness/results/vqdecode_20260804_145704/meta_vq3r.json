@@ -1,0 +1,33 @@
+{
+  "stages": 3,
+  "entries": 256,
+  "vec_dim": 8,
+  "block": 64,
+  "layer": 1,
+  "expert": 0,
+  "codebook_id": 0,
+  "fmt": "VQ3R",
+  "kinds": {
+    "gate": {
+      "M": 1024,
+      "N": 2304,
+      "nvec": 294912,
+      "idx_bytes": 884736,
+      "cb_base_kind": 0
+    },
+    "up": {
+      "M": 1024,
+      "N": 2304,
+      "nvec": 294912,
+      "idx_bytes": 884736,
+      "cb_base_kind": 1
+    },
+    "down": {
+      "M": 2304,
+      "N": 1024,
+      "nvec": 294912,
+      "idx_bytes": 884736,
+      "cb_base_kind": 2
+    }
+  }
+}

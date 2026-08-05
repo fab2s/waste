@@ -1,0 +1,18 @@
+# gate1_levers clockside  2026-08-04T17:23:13+02:00
+# WASTE 0.6.3 (container v0, backend AVX-512, crc32 slice8, x86_64)
+# pinned cpus=0-5 threads=6 n=512 reps=3
+# DIMM configured speed: 6000 MT/s
+
+== CLOCK LEVER, one side (compute varies, bandwidth fixed) ==
+This side runs at the CURRENT governor: powersave
+  governor=powersave                  15.6164 tok/s  bytes_read 15244357632  (warm-up, discarded)
+  governor=powersave                  15.5648 tok/s  bytes_read 15244357632
+  governor=powersave                  15.6050 tok/s  bytes_read 15244357632
+  governor=powersave                  15.6164 tok/s  bytes_read 15244357632
+  -> governor=powersave MEDIAN: 15.6050 tok/s
+  in-load clocks: 5332 MHz in-load median over 28 samples
+
+NEXT: change ONLY the governor and re-run this exact command.
+  sudo cpupower frequency-set -g powersave    # or performance
+READ: if the two medians are within a couple of percent while in-load clocks
+      differ by ~20%, the path is NOT compute-bound.

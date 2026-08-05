@@ -1,0 +1,13 @@
+# nvidia_fs module availability, 2026-08-04T10:48:56+02:00
+modinfo nvidia_fs: modinfo: ERROR: Module nvidia_fs not found.
+lsmod | grep nvidia_fs: 0 matches
+running driver: nvidia-driver-595-open 595.71.05-0ubuntu0.26.04.1
+loaded module:  /lib/modules/7.0.0-28-generic/kernel/nvidia-595-open/nvidia.ko
+dkms status:    dkms not installed
+kernel:         7.0.0-28-generic
+cmdline:        BOOT_IMAGE=/boot/vmlinuz-7.0.0-28-generic root=UUID=3432b962-2d1b-4341-be39-1728ac7dbb50 ro quiet splash amd_iommu=on iommu=pt crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+
+# apt would pull a CONFLICTING driver DKMS package:
+Inst dkms (3.2.2-1ubuntu1 Ubuntu:26.04/resolute [all])
+Inst nvidia-dkms-590-open (595.84-0ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst nvidia-fs-dkms (2.19.7~12.4.1-8 Ubuntu:26.04/resolute [amd64])

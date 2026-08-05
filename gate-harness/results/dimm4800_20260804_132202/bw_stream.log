@@ -1,0 +1,9 @@
+# DIMM_MTS=4800  governor=performance  (thread list matched to clean_20260804_110412)
+threads  1  array 192 MB  COPY   38.5  TRIAD   38.9  READ   21.8  GB/s
+threads  2  array 192 MB  COPY   59.9  TRIAD   42.9  READ   41.2  GB/s
+threads  4  array 192 MB  COPY   57.4  TRIAD   42.0  READ   53.8  GB/s
+threads  6  array 192 MB  COPY   57.7  TRIAD   43.6  READ   63.4  GB/s
+threads  8  array 192 MB  COPY   39.4  TRIAD   41.3  READ   51.0  GB/s
+threads 12  array 192 MB  COPY   39.8  TRIAD   41.1  READ   48.3  GB/s
+threads 16  array 192 MB  COPY   39.4  TRIAD   40.6  READ   48.9  GB/s
+threads 24  array 192 MB  COPY   39.2  TRIAD   39.1  READ   48.8  GB/s

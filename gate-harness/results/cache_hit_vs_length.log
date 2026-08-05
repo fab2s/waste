@@ -1,0 +1,5 @@
+# cache hit rate vs run length — the 98.1% figure gate 3's Amdahl bound rests on
+# taskset -c 0-5 ./waste bench <container> --budget 22G --threads 6 -n N --json
+-n 256 : {"tokens":256,"tok_per_s":14.8042,"experts_hit":51576,"experts_missed":3277,"bytes_read":13092495360,"direct_io":true}
+-n 512 : {"tokens":512,"tok_per_s":15.5640,"experts_hit":104339,"experts_missed":3762,"bytes_read":15244357632,"direct_io":true}
+-n 1024 : {"tokens":989,"tok_per_s":15.4538,"experts_hit":203315,"experts_missed":4002,"bytes_read":16246960128,"direct_io":true}

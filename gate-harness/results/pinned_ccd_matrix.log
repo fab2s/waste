@@ -1,0 +1,15 @@
+--- repeat 1 ---
+6thr CCD1 only             cpus 0-5            thr  6 :   11.01 tok/s  Tccd1 55->56 C  bytes 15244357632
+6thr split 3+3             cpus 0,1,2,6,7,8    thr  6 :    9.16 tok/s  Tccd1 56->56 C  bytes 15244357632
+6thr CCD2 only             cpus 6-11           thr  6 :   11.94 tok/s  Tccd1 56->56 C  bytes 15244357632
+12thr both CCD phys        cpus 0-11           thr 12 :   14.55 tok/s  Tccd1 55->55 C  bytes 15244357632
+12thr CCD1+SMT             cpus 0-5,12-17      thr 12 :   14.90 tok/s  Tccd1 54->54 C  bytes 15244357632
+24thr everything           cpus 0-23           thr 24 :   11.80 tok/s  Tccd1 54->54 C  bytes 15244357632
+--- repeat 2 ---
+6thr CCD1 only             cpus 0-5            thr  6 :   15.37 tok/s  Tccd1 53->53 C  bytes 15244357632
+6thr split 3+3             cpus 0,1,2,6,7,8    thr  6 :   11.61 tok/s  Tccd1 53->53 C  bytes 15244357632
+6thr CCD2 only             cpus 6-11           thr  6 :   15.19 tok/s  Tccd1 52->53 C  bytes 15244357632
+12thr both CCD phys        cpus 0-11           thr 12 :   14.61 tok/s  Tccd1 52->53 C  bytes 15244357632
+12thr CCD1+SMT             cpus 0-5,12-17      thr 12 :   14.86 tok/s  Tccd1 52->53 C  bytes 15244357632
+24thr everything           cpus 0-23           thr 24 :   11.86 tok/s  Tccd1 52->53 C  bytes 15244357632
+=== done ===
